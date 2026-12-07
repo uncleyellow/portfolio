@@ -1,0 +1,9 @@
+{
+  "name": "Duong Dinh Khanh — Portfolio",
+  "short_name": "Khanh",
+  "start_url": "/portfolio/",
+  "scope": "/portfolio/",
+  "display": "standalone",
+  "background_color": "#0b0d12",
+  "theme_color": "#0b0d12"
+}

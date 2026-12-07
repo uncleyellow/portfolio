@@ -1,0 +1,27 @@
+{
+  "name": "khanh-portfolio",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Portfolio, certifications page and CV of Duong Dinh Khanh (static site, no framework).",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "coverage": "vitest run --coverage",
+    "lint": "eslint .",
+    "check": "npm run lint && npm run coverage",
+    "cv:fpt": "python -I tools/build_fpt_cv.py \"FPT_CV_Template 47.docx\" KhanhDuongDinh_FPT_CV.docx",
+    "build": "node scripts/build.js"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@vitest/coverage-v8": "^5.1.2",
+    "esbuild": "^0.28.2",
+    "eslint": "^10.16.0",
+    "eslint-plugin-jsdoc": "^63.3.3",
+    "eslint-plugin-sonarjs": "^4.2.3",
+    "globals": "^17.15.0",
+    "jsdom": "^29.1.1",
+    "vitest": "^5.1.2"
+  }
+}

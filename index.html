@@ -3,6 +3,9 @@
   
   <head>
     <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action https://formsubmit.co; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <meta name="viewport" content="width=device-width, initial-scale=1.0"
     />
     <meta name="description" content="Duong Dinh Khanh — Frontend / Fullstack Developer, 5+ years. Angular, React, TypeScript, Node.js, Python. Building Form.io healthcare platforms at GE HealthCare. Claude Certified Architect (Professional) and Databricks Certified Data Engineer Professional.">
@@ -24,7 +27,9 @@
     <meta name="twitter:image" content="https://uncleyellow.github.io/portfolio/assets/img/avatar.jpg"
     />
     <!-- Theme -->
-    <meta name="theme-color" content="#0B1629" />
+    <meta name="theme-color" content="#0B1629" media="(prefers-color-scheme: dark)" />
+    <meta name="theme-color" content="#F8FAFC" media="(prefers-color-scheme: light)" />
+    <script src="./src/theme-init.js"></script>
     <title>
       Duong Dinh Khanh | Frontend & AI-Integrated Fullstack Developer — Angular, Form.io, Claude
     </title>
@@ -109,11 +114,12 @@
         </li>
       </ul>
       <div class="nav-right">
+        <button type="button" class="theme-toggle" aria-label="Switch theme">🌙</button>
         <div class="lang-toggle">
-          <button class="lang-btn active" onclick="setLang('en')">
+          <button class="lang-btn active" data-lang="en">
             EN
           </button>
-          <button class="lang-btn" onclick="setLang('vi')">
+          <button class="lang-btn" data-lang="vi">
             VI
           </button>
         </div>
@@ -128,27 +134,27 @@
       </div>
     </nav>
     <div class="mobile-menu" id="mobileMenu">
-      <a href="#skills" onclick="closeMobile()" data-i18n="nav.skills">
+      <a href="#skills" data-i18n="nav.skills">
         Skills
       </a>
-      <a href="#experience" onclick="closeMobile()" data-i18n="nav.experience">
+      <a href="#experience" data-i18n="nav.experience">
         Experience
       </a>
-      <a href="#projects" onclick="closeMobile()" data-i18n="nav.projects">
+      <a href="#projects" data-i18n="nav.projects">
         Projects
       </a>
-      <a href="certificates.html" onclick="closeMobile()" data-i18n="nav.certs">
+      <a href="certificates.html" data-i18n="nav.certs">
         Certifications
       </a>
-      <a href="#contact" onclick="closeMobile()" style="color:var(--accent)"
+      <a href="#contact" style="color:var(--accent)"
       data-i18n="nav.hire_arrow">
         Hire Me →
       </a>
       <div class="mobile-lang">
-        <button class="lang-btn active" onclick="setLang('en')">
+        <button class="lang-btn active" data-lang="en">
           EN
         </button>
-        <button class="lang-btn" onclick="setLang('vi')">
+        <button class="lang-btn" data-lang="vi">
           VI
         </button>
       </div>
@@ -392,17 +398,23 @@
                 FPT Software — GE HealthCare Saudi Arabia (FMT)
               </div>
               <ul class="exp-list">
-                <li data-i18n="exp0.b1">
-                  Building FMT, a medical-equipment management platform on a Form.io dynamic-form engine, with schema-driven forms, validation and workflows.
+<li data-i18n="exp0.b1">
+                  Building FMT, a medical-equipment management platform for GE HealthCare Saudi Arabia on Form.io, delivered through FPT Software.
                 </li>
                 <li data-i18n="exp0.b2">
-                  Delivered the User Management module: role-based access control, permissions and user lifecycle.
+                  AA and AR modules: customised Form.io forms, Liquibase database changes and Angular code.
                 </li>
                 <li data-i18n="exp0.b3">
-                  Built the Client Onboarding flow so new hospital and clinic clients can be set up through configurable Form.io forms.
+                  Workflow Management: runs approval workflows through multi-level approval, levels 1 to 10.
                 </li>
                 <li data-i18n="exp0.b4">
-                  Developed AI Intelligent features that assist users with equipment data and form workflows, with Claude-based LLM integration.
+                  User Management: role- and group-based permission model.
+                </li>
+                <li data-i18n="exp0.b5">
+                  Client Onboarding: provisions a new tenant for each new client.
+                </li>
+                <li data-i18n="exp0.b6">
+                  Fleet Intelligent: a Claude-style AI chat assistant for fleet and equipment data.
                 </li>
               </ul>
             </div>
@@ -917,14 +929,16 @@
             </h3>
 
             <p class="project-desc" data-i18n="p10.desc">
-              Medical-equipment management platform for GE HealthCare built on Form.io. I own the User Management, Client Onboarding and AI Intelligent modules.
+              Medical-equipment management platform for GE HealthCare Saudi Arabia, delivered through FPT Software on Form.io. My modules: AA and AR (Form.io, Liquibase, Angular), Workflow Management (approval levels 1–10), User Management (role / group permissions), Client Onboarding (new tenant) and Fleet Intelligent (Claude-style AI chat).
             </p>
 
             <div class="project-stack">
               <span class="project-tag">Angular</span>
               <span class="project-tag">Form.io</span>
               <span class="project-tag">TypeScript</span>
+              <span class="project-tag">Liquibase</span>
               <span class="project-tag">RBAC</span>
+              <span class="project-tag">Multi-tenant</span>
               <span class="project-tag">Claude API</span>
             </div>
 
@@ -1655,7 +1669,7 @@
                 GE HealthCare Saudi Arabia — FMT (FPT Software)
               </h3>
               <p class="timeline-text" data-i18n="about.timeline.gehc.desc">
-                Building a Form.io-based medical-equipment management platform. Delivered User Management, Client Onboarding and AI Intelligent modules.
+                Building a Form.io-based medical-equipment management platform. Modules: AA and AR, Workflow Management (approval levels 1–10), User Management (role / group permissions), Client Onboarding (new tenant) and Fleet Intelligent (Claude-style AI chat).
               </p>
               <div class="timeline-tags">
                 <span>Angular</span>
@@ -1850,7 +1864,8 @@
               class="contact-form"
               enctype="multipart/form-data">
               <input type="hidden" name="_template" value="table">
-              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_captcha" value="true">
+              <input type="text" name="_honey" class="visually-hidden" tabindex="-1" autocomplete="off" aria-hidden="true">
 
               <div class="form-row">
                 <div class="input-group">
@@ -1858,7 +1873,7 @@
                   <input
                     type="text"
                     name="name"
-                    id="contactName"
+                    id="contactName" maxlength="100" autocomplete="name"
                     required
                     autocomplete="name"
                   >
@@ -1872,7 +1887,7 @@
                   <input
                     type="email"
                     name="email"
-                    id="contactEmail"
+                    id="contactEmail" maxlength="254" autocomplete="email"
                     required
                     autocomplete="email"
                   >
@@ -1886,7 +1901,7 @@
                 <span class="input-icon">💬</span>
                 <textarea
                   name="message"
-                  id="contactMessage"
+                  id="contactMessage" maxlength="5000"
                   rows="5"
                   required
                 ></textarea>
@@ -1965,7 +1980,7 @@
                </a>
              </div>
             <div class="social-links">
-              <a href="https://github.com/uncleyellow" target="_blank" class="social-link"
+              <a href="https://github.com/uncleyellow" target="_blank" rel="noopener noreferrer" class="social-link"
               title="GitHub">
                 💻
               </a>
@@ -2008,11 +2023,7 @@
         </iframe>
       </div>
     </div>
-    <script src="./skills.js" type="module"></script>
-    <script src="./main.js" type="module">
-    </script>
-    <script src="./intro-greeting.js">
-    </script>
+    <script src="./src/entries/home.js" type="module"></script>
   </body>
 
 </html>

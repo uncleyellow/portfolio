@@ -30,3 +30,7 @@
 .cert-btn.ghost:hover{background:var(--accent-dim)}
 .cert-empty{color:var(--muted)}
 @media (max-width:480px){.certs-bar{padding:14px 18px}.cert-grid{grid-template-columns:1fr}}
+
+.certs-actions{display:flex;align-items:center;gap:12px}
+:root[data-theme="light"] .cert-btn{color:#fff}
+:root[data-theme="light"] .cert-btn.ghost{color:var(--accent);background:transparent}

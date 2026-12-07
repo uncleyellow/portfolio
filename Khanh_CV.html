@@ -3,14 +3,20 @@
   
   <head>
     <meta charset="UTF-8">
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action https://formsubmit.co; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
     <title>
       Duong Dinh Khanh — CV
     </title>
     <link rel="stylesheet" href="./assets/css/cv.css">
+    <link rel="stylesheet" href="./assets/css/cv-theme.css">
+    <script src="./src/theme-init.js" data-theme-default="light"></script>
     <link rel="icon" href="./assets/img/favicon.png">
   </head>
   
   <body>
+    <button type="button" class="theme-toggle cv-theme-toggle" aria-label="Switch theme">🌙</button>
     <!-- ════════════════════════════════════════ PAGE 1 ════════════════════════════════════════
     -->
     <div class="page">
@@ -382,7 +388,7 @@
             <strong>
               Form.io-based medical-equipment management platform for GE HealthCare Saudi Arabia
             </strong>
-            as a developer at <strong>FPT Software</strong> (User Management, Client Onboarding, AI Intelligent). Previously led Angular feature development
+            as a developer at <strong>FPT Software</strong> (AA/AR, Workflow Management, User Management, Client Onboarding, Fleet Intelligent AI chat). Previously led Angular feature development
             for
             <strong>
               Cebu Pacific Air
@@ -491,14 +497,13 @@
             </div>
             <ul class="exp-ul">
               <li>
-                Building <strong>FMT</strong>, a medical-equipment management platform on the
-                <strong>Form.io</strong> dynamic-form engine with schema-driven forms, validation and workflows.
+                <strong>AA &amp; AR modules:</strong> customised <strong>Form.io</strong> forms, <strong>Liquibase</strong> DB changes and Angular code.
               </li>
               <li>
-                Delivered <strong>User Management</strong> (RBAC) and <strong>Client Onboarding</strong> for new hospital / clinic clients.
+                <strong>Workflow Management</strong> (approval levels 1–10), <strong>User Management</strong> (role / group permissions) and <strong>Client Onboarding</strong> (new tenant).
               </li>
               <li>
-                Built <strong>AI Intelligent</strong> features (Claude LLM) for equipment data and form workflows; SOLID-based modules.
+                <strong>Fleet Intelligent:</strong> Claude-style AI chat assistant for fleet and equipment data.
               </li>
             </ul>
           </div>
@@ -854,8 +859,7 @@
                 GEHC FMT — Medical Equipment Management
               </div>
               <div class="proj-desc">
-                Form.io-based platform for GE HealthCare Saudi Arabia (via FPT Software). Owned User Management (RBAC), Client
-                Onboarding and AI Intelligent modules.
+                Form.io platform for GE HealthCare Saudi Arabia (via FPT Software). AA/AR, Workflow (levels 1–10), User Management, Client Onboarding (tenant) and Fleet Intelligent AI chat.
               </div>
               <div class="tags">
                 <span class="tag">
@@ -1122,6 +1126,7 @@
       <!-- /main p2 -->
     </div>
     <!-- /page 2 -->
+  <script type="module" src="./src/entries/cv.js"></script>
   </body>
 
 </html>

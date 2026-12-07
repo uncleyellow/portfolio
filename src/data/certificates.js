@@ -1,11 +1,11 @@
 /**
- * Certificate catalogue (data only).
- *
- * Open/Closed: to add a certificate (e.g. a future Claude exam) append ONE object
- * to CERTIFICATES and drop the PDF in assets/certs/. No other file changes.
- *
- * status: "active" | "upcoming" (upcoming renders a "Coming soon" card, no links)
+ * @file Danh mục chứng chỉ (chỉ dữ liệu).
+ * Thêm chứng chỉ mới: thêm MỘT object vào {@link CERTIFICATES} và PDF vào `assets/certs/`
+ * (nguyên tắc Open/Closed — không cần sửa file khác).
+ * `status`: "active" | "upcoming" (upcoming hiện thẻ "Sắp có", không có link).
+ * @module data/certificates
  */
+/** Tên nhóm chứng chỉ theo ngôn ngữ. */
 export const CERT_CATEGORIES = {
   ai: { en: "AI", vi: "AI" },
   data: { en: "Data Engineering", vi: "Kỹ thuật dữ liệu" },
@@ -13,6 +13,7 @@ export const CERT_CATEGORIES = {
   education: { en: "Education", vi: "Học vấn" }
 };
 
+/** @type {import("../features/certificates.js").Certificate[]} Danh sách chứng chỉ. */
 export const CERTIFICATES = [
   {
     id: "claude-architect-professional",
@@ -78,6 +79,7 @@ export const CERTIFICATES = [
   //   name: { en: "...", vi: "..." }, skills: [] }
 ];
 
+/** Nhãn giao diện trang chứng chỉ theo ngôn ngữ. */
 export const CERT_UI = {
   en: {
     pageTitle: "Certifications — Duong Dinh Khanh",

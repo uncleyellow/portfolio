@@ -1,8 +1,12 @@
 /**
- * Skill catalogue (data only). Open/Closed: add a skill by appending an object.
- * `since` (year) is turned into "N+ yrs" at render time, so it never goes stale.
- * Only claim what is backed by a project listed in `projects`.
+ * @file Danh mục kỹ năng (chỉ dữ liệu).
+ * Thêm kỹ năng = thêm một object (nguyên tắc Open/Closed).
+ * `since` (năm) được đổi thành "N+ năm" lúc hiển thị nên không bao giờ lỗi thời.
+ * Chỉ ghi kỹ năng có dự án chứng minh trong `projects`.
+ * @module data/skills
  */
+
+/** @type {import("../features/skills.js").Skill[]} Danh sách kỹ năng. */
 export const SKILLS = [
   { id: "angular", icon: "🅰️", name: "Angular", since: 2021,
     tags: ["NgRx", "AngularJS", "Enterprise UI"],
@@ -15,7 +19,7 @@ export const SKILLS = [
     projects: ["GEHC FMT"] },
   { id: "ai", icon: "🤖", name: "AI / LLM", since: 2024,
     tags: ["Claude API", "Ollama", "YOLOv8", "Agents"],
-    projects: ["GEHC FMT — AI Intelligent", "RATRACO", "Freelance AI automation"] },
+    projects: ["GEHC FMT — Fleet Intelligent", "RATRACO", "Freelance AI automation"] },
   { id: "react", icon: "⚛️", name: "React / React Native",
     tags: ["Mobile", "Cross-platform"],
     projects: ["Japanese Learning App"] },
@@ -27,6 +31,7 @@ export const SKILLS = [
     projects: ["Cebu Pacific Air", "Techcombank", "GEHC FMT"] }
 ];
 
+/** @type {Record<string, import("../features/skills.js").SkillLabels>} Nhãn theo ngôn ngữ. */
 export const SKILL_UI = {
   en: { yrs: "yrs", since: "Since", used: "Used in" },
   vi: { yrs: "năm", since: "Từ", used: "Đã dùng trong" }

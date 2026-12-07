@@ -2,6 +2,9 @@
 <html lang="en">
 <head>
   <meta charset="UTF-8" />
+    <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https:; connect-src 'self' https://api.github.com; frame-src 'self'; object-src 'none'; base-uri 'self'; form-action https://formsubmit.co; upgrade-insecure-requests">
+    <meta name="referrer" content="strict-origin-when-cross-origin">
+    <meta http-equiv="X-Content-Type-Options" content="nosniff">
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta name="description" content="Certifications of Duong Dinh Khanh: Claude Certified Architect Professional, Claude Certified Associate Foundations, Databricks Certified Data Engineer Professional." />
   <title>Certifications — Duong Dinh Khanh</title>
@@ -11,14 +14,18 @@
   <meta property="og:title" content="Certifications — Duong Dinh Khanh" />
   <meta property="og:type" content="website" />
   <link rel="canonical" href="https://uncleyellow.github.io/portfolio/certificates.html" />
+  <script src="./src/theme-init.js"></script>
   <link rel="icon" href="./assets/img/favicon.png">
 </head>
 <body>
   <header class="certs-bar">
     <a class="certs-back" href="index.html#more" data-t="back">← Back to portfolio</a>
+    <div class="certs-actions">
+    <button type="button" class="theme-toggle" aria-label="Switch theme">🌙</button>
     <div class="lang-toggle">
       <button class="lang-btn active" data-lang="en">EN</button>
       <button class="lang-btn" data-lang="vi">VI</button>
+    </div>
     </div>
   </header>
   <main class="container certs-main">
@@ -30,6 +37,6 @@
     <div class="cert-filters" id="certFilters"></div>
     <div class="cert-grid" id="certGrid"></div>
   </main>
-  <script type="module" src="./certificates.js"></script>
+  <script type="module" src="./src/entries/certificates.js"></script>
 </body>
 </html>
