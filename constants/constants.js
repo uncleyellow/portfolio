@@ -6,8 +6,8 @@ export const CONFIG = {
 };
 
 export const TEXT = {
-  TITLE_EN: "Portfolio — Frontend / Fullstack Developer",
-  TITLE_VI: "Portfolio — Lập trình viên Frontend / Fullstack"
+  TITLE_EN: "Duong Dinh Khanh | Frontend & AI-Integrated Fullstack Developer",
+  TITLE_VI: "Dương Đình Khánh | Lập trình viên Frontend & Fullstack tích hợp AI"
 };
 
 export const SELECTORS = {

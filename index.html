@@ -5,16 +5,19 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0"
     />
-    <meta name="description" content="Portfolio of Duong Dinh Khanh, a Frontend and Fullstack Developer with 5+ years of experience in Angular, React, TypeScript, Python, Node.js, and AI-powered web applications">
-    <meta name="keywords" content="Frontend Developer, Angular, React, Python, Portfolio">
+    <meta name="description" content="Duong Dinh Khanh — Frontend / Fullstack Developer, 5+ years. Angular, React, TypeScript, Node.js, Python. Building Form.io healthcare platforms at GE HealthCare. Claude Certified Architect (Professional) and Databricks Certified Data Engineer Professional.">
+    <meta name="keywords" content="Frontend Developer, Fullstack Developer, Angular, React, TypeScript, Form.io, Claude API, LLM, Databricks, Healthcare, Portfolio">
+    <link rel="canonical" href="https://uncleyellow.github.io/portfolio/" />
+    <meta property="og:url" content="https://uncleyellow.github.io/portfolio/" />
+    <meta property="og:image:alt" content="Portrait of Duong Dinh Khanh" />
     <meta name="author" content="Duong Dinh Khanh">
-    <meta property="og:title" content="Duong Dinh Khanh | Frontend & Fullstack Developer">
+    <meta property="og:title" content="Duong Dinh Khanh | Frontend & AI-Integrated Fullstack Developer — Angular, Form.io, Claude">
     <meta property="og:description" content="Frontend and Fullstack Developer specializing in Angular, React, TypeScript, Python, Node.js, and AI-powered applications">
-    <meta property="og:image" content="./assets/img/avatar.jpg">
+    <meta property="og:image" content="https://uncleyellow.github.io/portfolio/assets/img/avatar.jpg">
     <meta property="og:type" content="website">
     <!-- Twitter / X Card -->
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="Duong Dinh Khanh | Frontend & Fullstack Developer"
+    <meta name="twitter:title" content="Duong Dinh Khanh | Frontend & AI-Integrated Fullstack Developer — Angular, Form.io, Claude"
     />
     <meta name="twitter:description" content="Frontend and Fullstack Developer specializing in Angular, React, TypeScript, Python, Node.js, and AI-powered applications."
     />
@@ -23,7 +26,7 @@
     <!-- Theme -->
     <meta name="theme-color" content="#0B1629" />
     <title>
-      Duong Dinh Khanh | Frontend & Fullstack Developer
+      Duong Dinh Khanh | Frontend & AI-Integrated Fullstack Developer — Angular, Form.io, Claude
     </title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -37,7 +40,13 @@
         "@context": "https://schema.org",
         "@type": "Person",
         "name": "Duong Dinh Khanh",
-        "jobTitle": "Frontend / Fullstack Developer",
+        "jobTitle": "Frontend / AI-Integrated Fullstack Developer",
+        "worksFor": { "@type": "Organization", "name": "GE HealthCare" },
+        "hasCredential": [
+          { "@type": "EducationalOccupationalCredential", "name": "Claude Certified Architect - Professional", "recognizedBy": { "@type": "Organization", "name": "Anthropic" } },
+          { "@type": "EducationalOccupationalCredential", "name": "Claude Certified Associate - Foundations", "recognizedBy": { "@type": "Organization", "name": "Anthropic" } },
+          { "@type": "EducationalOccupationalCredential", "name": "Databricks Certified Data Engineer Professional", "recognizedBy": { "@type": "Organization", "name": "Databricks" } }
+        ],
         "url": "https://uncleyellow.github.io/portfolio/",
         "image": "https://uncleyellow.github.io/portfolio/assets/img/avatar.jpg",
         "email": "mailto:kiniemboquenjerry@gmail.com",
@@ -48,12 +57,13 @@
           "addressCountry": "VN"
         },
         "sameAs": ["https://github.com/uncleyellow"],
-        "knowsAbout": ["Angular", "React", "TypeScript", "JavaScript", "Python", "Node.js", "Frontend Development", "Fullstack Development", "AI Integration", "REST API"]
+        "knowsAbout": ["Form.io", "Claude API", "Angular", "React", "TypeScript", "JavaScript", "Python", "Node.js", "Frontend Development", "Fullstack Development", "AI Integration", "REST API"]
       }
     </script>
   </head>
   
   <body>
+    <a class="skip-link" href="#skills">Skip to content</a>
     <div id="progressBar">
     </div>
     <!-- ✅ MÀN CHÀO ĐEN – ĐẶT NGAY ĐẦU BODY -->
@@ -88,6 +98,11 @@
           </a>
         </li>
         <li>
+          <a href="certificates.html" data-i18n="nav.certs">
+            Certifications
+          </a>
+        </li>
+        <li>
           <a href="#contact" class="nav-cta" data-i18n="nav.hire">
             Hire Me
           </a>
@@ -102,7 +117,7 @@
             VI
           </button>
         </div>
-        <div class="hamburger" id="hamburger">
+        <div class="hamburger" id="hamburger" role="button" tabindex="0" aria-label="Toggle menu" aria-controls="mobileMenu">
           <span>
           </span>
           <span>
@@ -122,7 +137,7 @@
       <a href="#projects" onclick="closeMobile()" data-i18n="nav.projects">
         Projects
       </a>
-      <a href="#more" onclick="closeMobile()" data-i18n="nav.certs">
+      <a href="certificates.html" onclick="closeMobile()" data-i18n="nav.certs">
         Certifications
       </a>
       <a href="#contact" onclick="closeMobile()" style="color:var(--accent)"
@@ -236,7 +251,7 @@
           </div>
           <div class="hero-avatar-card">
             <div class="avatar-bg">
-              <img src="./assets/img/avatar.jpg" alt="avatar" class="avatar-img" loading="lazy"
+              <img src="./assets/img/avatar.jpg" alt="Portrait of Duong Dinh Khanh" class="avatar-img" loading="lazy"
               />
               <div class="avatar-name-label" data-i18n="hero.avatar_role">
                 Frontend Developer
@@ -256,6 +271,12 @@
                 </span>
                 <span class="badge">
                   TypeScript
+                </span>
+                <span class="badge">
+                  Form.io
+                </span>
+                <span class="badge">
+                  Claude
                 </span>
               </div>
             </div>
@@ -277,230 +298,7 @@
             A focused stack built through years of real-world delivery.
           </p>
         </div>
-        <div class="skills-grid">
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🅰️
-                </span>
-                Angular
-              </div>
-              <span class="skill-pct">
-                95%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="95">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  ⚛️
-                </span>
-                React / React Native
-              </div>
-              <span class="skill-pct">
-                90%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="90">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🟢
-                </span>
-                <span data-i18n="skill.node">
-                </span>
-              </div>
-              <span class="skill-pct">
-                85%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="85">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  💛
-                </span>
-                JavaScript / TypeScript
-              </div>
-              <span class="skill-pct">
-                95%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="95">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🎨
-                </span>
-                HTML / CSS / UI
-              </div>
-              <span class="skill-pct">
-                95%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="95">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🐍
-                </span>
-                Python
-              </div>
-              <span class="skill-pct">
-                80%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="80">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🗄️
-                </span>
-                SQL / Microservices
-              </div>
-              <span class="skill-pct">
-                75%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="75">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  📓
-                </span>
-                MongoDB
-              </div>
-              <span class="skill-pct">
-                80%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="80">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  👁️
-                </span>
-                YOLOv8 / Computer Vision
-              </div>
-              <span class="skill-pct">
-                78%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="78">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🧠
-                </span>
-                Ollama / Local LLM
-              </div>
-              <span class="skill-pct">
-                80%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="80">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🎥
-                </span>
-                RTSP Camera Processing
-              </div>
-              <span class="skill-pct">
-                75%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="75">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🐳
-                </span>
-                Docker / Deployment
-              </div>
-              <span class="skill-pct">
-                78%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="78">
-              </div>
-            </div>
-          </div>
-          <div class="skill-card reveal">
-            <div class="skill-header">
-              <div class="skill-name">
-                <span class="skill-icon">
-                  🖌️
-                </span>
-                UI/UX / Figma
-              </div>
-              <span class="skill-pct">
-                85%
-              </span>
-            </div>
-            <div class="skill-track">
-              <div class="skill-fill" data-width="85">
-              </div>
-            </div>
-          </div>
-        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
         <div class="skill-cats reveal" style="transition-delay:0.2s">
           <div class="skill-cat-card">
             <span class="skill-cat-icon">
@@ -511,7 +309,7 @@
                 AI Integration
               </div>
               <div class="skill-cat-sub">
-                LLM · Chatbot · Automation
+                LLM · Claude API · Agents · Automation
               </div>
             </div>
           </div>
@@ -550,7 +348,7 @@
                 Code Review
               </div>
               <div class="skill-cat-sub">
-                QA · BA Collaboration
+                QA · BA Collaboration · SOLID
               </div>
             </div>
           </div>
@@ -579,11 +377,44 @@
             <div class="exp-card">
               <div class="exp-meta">
                 <div class="exp-role">
-                  <span data-i18n="exp1.role">
-                    Frontend Developer
+                  <span data-i18n="exp0.role">
+                    Senior Frontend / AI-Integrated Developer
                   </span>
                   <span class="tag-latest" data-i18n="exp.current">
                     Current
+                  </span>
+                </div>
+                <span class="exp-period">
+                  Jun 2026 — Present
+                </span>
+              </div>
+              <div class="exp-company" data-i18n="exp0.company">
+                FPT Software — GE HealthCare Saudi Arabia (FMT)
+              </div>
+              <ul class="exp-list">
+                <li data-i18n="exp0.b1">
+                  Building FMT, a medical-equipment management platform on a Form.io dynamic-form engine, with schema-driven forms, validation and workflows.
+                </li>
+                <li data-i18n="exp0.b2">
+                  Delivered the User Management module: role-based access control, permissions and user lifecycle.
+                </li>
+                <li data-i18n="exp0.b3">
+                  Built the Client Onboarding flow so new hospital and clinic clients can be set up through configurable Form.io forms.
+                </li>
+                <li data-i18n="exp0.b4">
+                  Developed AI Intelligent features that assist users with equipment data and form workflows, with Claude-based LLM integration.
+                </li>
+              </ul>
+            </div>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-dot">
+            </div>
+            <div class="exp-card">
+              <div class="exp-meta">
+                <div class="exp-role">
+                  <span data-i18n="exp1.role">
+                    Frontend Developer
                   </span>
                 </div>
                 <span class="exp-period">
@@ -732,14 +563,14 @@
             <div class="exp-card">
               <div class="exp-meta">
                 <div class="exp-role" data-i18n="exp3.role">
-                  Freelance Fullstack Developer
+                  Freelance Fullstack Developer (Part-time)
                 </div>
                 <span class="exp-period">
                   2021 — Present
                 </span>
               </div>
               <div class="exp-company" data-i18n="exp3.company">
-                Independent
+                Independent — Clients in Canada
               </div>
               <ul class="exp-list">
                 <li data-i18n="exp3.b1">
@@ -1070,6 +901,36 @@
             <div class="project-link project-link-private">
               <span data-i18n="project.cta.privateClient">
                 Private client project
+              </span>
+            </div>
+          </article>
+
+          <!-- 10 -->
+          <article class="project-card">
+            <div class="project-top">
+              <span class="project-num">10</span>
+              <span class="project-badge" data-i18n="p10.badge">Healthcare / AI</span>
+            </div>
+
+            <h3 class="project-title" data-i18n="p10.title">
+              GEHC FMT — Medical Equipment Management
+            </h3>
+
+            <p class="project-desc" data-i18n="p10.desc">
+              Medical-equipment management platform for GE HealthCare built on Form.io. I own the User Management, Client Onboarding and AI Intelligent modules.
+            </p>
+
+            <div class="project-stack">
+              <span class="project-tag">Angular</span>
+              <span class="project-tag">Form.io</span>
+              <span class="project-tag">TypeScript</span>
+              <span class="project-tag">RBAC</span>
+              <span class="project-tag">Claude API</span>
+            </div>
+
+            <div class="project-link project-link-private">
+              <span data-i18n="project.cta.privateEnterprise">
+                Private enterprise project
               </span>
             </div>
           </article>
@@ -1463,7 +1324,7 @@
         <div class="about-grid">
           <!-- ✅ AVATAR -->
           <div class="about-avatar reveal">
-            <img src="./assets/img/avatar.jpg" alt="avatar" loading="lazy" />
+            <img src="./assets/img/avatar.jpg" alt="Portrait of Duong Dinh Khanh" loading="lazy" width="400" height="400" />
           </div>
           <!-- ✅ TEXT -->
           <div class="about-text reveal">
@@ -1776,6 +1637,35 @@
               </div>
             </div>
           </div>
+          <div class="timeline-item2">
+            <div class="timeline-marker">
+              <span class="dot">
+              </span>
+            </div>
+            <div class="timeline-content">
+              <div class="timeline-top">
+                <div class="timeline-year">
+                  Jun 2026 — Present
+                </div>
+                <span class="timeline-badge">
+                  Healthcare / AI
+                </span>
+              </div>
+              <h3 class="timeline-title" data-i18n="about.timeline.gehc.title">
+                GE HealthCare Saudi Arabia — FMT (FPT Software)
+              </h3>
+              <p class="timeline-text" data-i18n="about.timeline.gehc.desc">
+                Building a Form.io-based medical-equipment management platform. Delivered User Management, Client Onboarding and AI Intelligent modules.
+              </p>
+              <div class="timeline-tags">
+                <span>Angular</span>
+                <span>Form.io</span>
+                <span>RBAC</span>
+                <span>Claude API</span>
+                <span>Healthcare</span>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -1793,7 +1683,45 @@
               </h2>
             </div>
             <div class="cert-list">
-              <!-- Official Certification: IELTS -->
+              <!-- Professional certifications (details: certificates.html) -->
+              <div class="cert-group-title" data-i18n="cert.pro.title">
+                Professional Certifications
+              </div>
+              <a href="certificates.html#claude-architect-professional" class="cert-item cert-link cert-official">
+                <span class="cert-icon">🤖</span>
+                <div class="cert-content">
+                  <div class="cert-name">Claude Certified Architect — Professional</div>
+                  <div class="cert-year" data-i18n="cert.claudeArch.sub">Anthropic · Nov 2026 – Nov 2027</div>
+                </div>
+                <span class="cert-open">↗</span>
+              </a>
+              <a href="certificates.html#claude-associate-foundations" class="cert-item cert-link cert-official">
+                <span class="cert-icon">🧠</span>
+                <div class="cert-content">
+                  <div class="cert-name">Claude Certified Associate — Foundations</div>
+                  <div class="cert-year" data-i18n="cert.claudeFound.sub">Anthropic · Nov 2026 – Nov 2027</div>
+                </div>
+                <span class="cert-open">↗</span>
+              </a>
+              <a href="certificates.html#databricks-data-engineer-professional" class="cert-item cert-link cert-official">
+                <span class="cert-icon">🧱</span>
+                <div class="cert-content">
+                  <div class="cert-name">Databricks Certified Data Engineer Professional</div>
+                  <div class="cert-year" data-i18n="cert.dbx.sub">Databricks · Sep 2026 – Sep 2028</div>
+                </div>
+                <span class="cert-open">↗</span>
+              </a>
+              <a href="certificates.html" class="cert-item cert-link cert-extra">
+                <span class="cert-icon">🏅</span>
+                <div class="cert-content">
+                  <div class="cert-name" data-i18n="cert.all.name">View all certifications</div>
+                  <div class="cert-year" data-i18n="cert.all.sub">Verified credentials · PDF · Credly</div>
+                </div>
+                <span class="cert-open">↗</span>
+              </a>
+              <div class="cert-group-title" data-i18n="cert.lang.title">
+                Languages &amp; Education
+              </div>
               <div class="cert-item cert-link cert-official">
                 <span class="cert-icon">
                   🌐
@@ -1808,13 +1736,13 @@
                 </div>
               </div>
               <!-- Official Certification: JLPT -->
-              <div href="#" target="_blank" rel="noopener noreferrer" class="cert-item cert-link cert-official">
+              <div class="cert-item cert-official">
                 <span class="cert-icon">
                   🇯🇵
                 </span>
                 <div class="cert-content">
                   <div class="cert-name">
-                    JLPT N5
+                    JLPT N4
                   </div>
                   <div class="cert-year" data-i18n="cert2.sub">
                     2021 · Japanese Language Proficiency
@@ -1822,7 +1750,7 @@
                 </div>
               </div>
               <!-- Education -->
-              <div href="#" target="_blank" rel="noopener noreferrer" class="cert-item cert-link cert-education">
+              <div class="cert-item cert-education">
                 <span class="cert-icon">
                   🏫
                 </span>
@@ -2080,6 +2008,7 @@
         </iframe>
       </div>
     </div>
+    <script src="./skills.js" type="module"></script>
     <script src="./main.js" type="module">
     </script>
     <script src="./intro-greeting.js">

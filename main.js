@@ -63,7 +63,7 @@ window.addEventListener('scroll', () => {
 
     navLinks.forEach(link => {
         link.classList.remove('active');
-        if (link.getAttribute('href').includes(current)) {
+        if (current && link.getAttribute('href') === `#${current}`) {
             link.classList.add('active');
         }
     });
@@ -159,9 +159,7 @@ async function loadLang(lang) {
 
     // update title
     document.title =
-        lang === CONFIG.VI_LANG ?
-        'Portfolio — Lập trình viên Frontend / Fullstack' :
-        'Portfolio — Frontend / Fullstack Developer';
+        lang === CONFIG.VI_LANG ? TEXT.TITLE_VI : TEXT.TITLE_EN;
 
     // update active button
     document.querySelectorAll('.lang-btn').forEach(btn => {
@@ -446,7 +444,7 @@ function updateToggleIcon(item, isOpen) {
  */
 function setLang(lang) {
     localStorage.setItem('lang', lang);
-    loadLang(lang);
+    loadLang(lang).then(() => document.dispatchEvent(new CustomEvent('langchange')));
 }
 
 globalThis.setLang = setLang;
@@ -473,6 +471,9 @@ const hamburger = document.getElementById('hamburger');
 const mobileMenu = document.getElementById('mobileMenu');
 
 if (hamburger && mobileMenu) {
+    hamburger.addEventListener('keydown', (e) => {
+        if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); hamburger.click(); }
+    });
     hamburger.addEventListener('click', () => {
         mobileMenu.classList.toggle('open');
     });

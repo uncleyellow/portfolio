@@ -1,125 +1,31 @@
-# 🚀 Khanh.dev — Portfolio
+# Khanh.dev — Portfolio
 
-> Frontend / Fullstack Developer Portfolio  
-> Built with passion, performance, and clean code mindset.
+Frontend / AI-Integrated Fullstack Developer portfolio (Angular, Form.io, Claude API). Static site, no framework.
 
----
+**Live:** https://uncleyellow.github.io/portfolio/
 
-## 🌐 Live Demo
+## Highlights
+- GEHC FMT — Form.io medical-equipment management (User Management, Client Onboarding, AI Intelligent)
+- Cebu Pacific Air, Techcombank, RATRACO AI platform, Hospital LIS, Viettel contracts
+- Certifications: Claude Certified Architect (Professional), Claude Certified Associate (Foundations), Databricks Certified Data Engineer Professional
 
-👉 https://your-domain.com  
+## Structure
+```
+index.html            main page          certificates.html   certifications page
+main.js               page behaviour     certificates.js     certificates page (SOLID classes)
+constants/            config + certificate data
+assets/css|i18n|img|certs
+Khanh_CV.html         CV (print to PDF, keep 2 pages)
+.claude/skills/gehc-fmt/SKILL.md   AI skill for the GEHC project
+```
 
----
+## Run locally
+ES modules need a server (not `file://`): `npx serve .` or VS Code Live Server.
 
-## 👨‍💻 About Me
+## Maintain
+- Text: `assets/i18n/en.json` + `vi.json` (`data-i18n` keys).
+- New certificate: add one object to `constants/certificates.js` and the PDF to `assets/certs/`.
+- CV PDF: headless Edge/Chrome `--print-to-pdf` on `Khanh_CV.html`.
 
-Frontend / Fullstack Developer with **5+ years** of experience building high-performance web applications.
-
-- ✅ Angular / React Specialist  
-- ✅ API Integration & System Design  
-- ✅ AI / LLM Integration  
-- ✅ Production-level development mindset  
-
----
-
-## 🧠 Featured Skills
-
-- ⚛️ Angular / React / React Native  
-- 🟢 Node.js / API Integration  
-- 🐍 Python (Backend / AI)  
-- 💛 TypeScript / JavaScript  
-- 🎨 UI/UX / Figma  
-- 🗄️ SQL / Microservices  
-
----
-
-## 📊 Portfolio Highlights
-
-- ✈️ Cebu Pacific Air — Booking System (Enterprise)
-- 🏥 Hospital LIS System  
-- 📡 Viettel Contract Management  
-- 📱 Japanese Learning Mobile App  
-- 🤖 AI Integration Projects  
-
----
-
-## 📦 Features
-
-- 🌍 **Multi-language (EN / VI)**
-- ✨ Smooth animations (Intersection Observer)
-- 💻 Dynamic GitHub repository fetch
-- 📄 CV Preview Modal
-- 📬 Contact Form (FormSubmit)
-- 📊 Case Study (Real dev workflow)
-
----
-
-## 🧩 Case Study Workflow
-
-This portfolio demonstrates a real-world development process:
-BA Refinement → Development → Unit Testing
-→ Pull Request → Code Review → Fix Sonar
-
-🏗️ Tech Stack
-
-| Layer       | Technology |
-|------------|-----------|
-| Frontend   | HTML, CSS, JavaScript |
-| UI Styling | Custom CSS (No framework) |
-| Animation  | Intersection Observer |
-| Backend    | Python / APIs |
-| Hosting    | Vercel / Netlify |
-
-🧠 System Design (Example)
-Frontend (Angular)
-↓
-API Layer
-↓
-Backend (Python)
-↓
-Database
-
-📂 Project Structure
-/assets
-/css
-/img
-/i18n
-en.json
-vi.json
-index.html
-main.js
-project-detail.html
-
-⚙️ Setup
-
-```bash
-git clone https://github.com/uncleyellow/portfolio.git
-cd portfolio
-👉 Open index.html directly or run live server
-
-🌍 Internationalization
-Language switching via:
-JavaScript
-setLang('en')
-setLang('vi')``
-
-📈 Future Improvements
-
-✅ Deep Case Study Pages
-✅ Advanced animations (GSAP)
-✅ Performance optimization
-✅ Dark / Light mode
-
-
-🤝 Contact
-
-📧 Email: kiniemboquenjerry@gmail.com
-💻 GitHub: https://github.com/uncleyellow
-📞 Phone: +84 985363602
-
-
-⭐ If you like this project
-Give it a ⭐ on GitHub!
-
-🧾 License
-MIT License — feel free to use & customize.
+## Contact
+GitHub: https://github.com/uncleyellow · Phone: +84 985 363 602
